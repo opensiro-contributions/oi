@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-01T135520Z--original-issue-publication",
+  "recorded_at": "2026-12-01T13:55:20Z",
+  "actor": "xLagerFeuer (owner-approved AI-assisted execution via Siro VM)",
+  "kind": "PUBLICATION_VERIFIED",
+  "decision": "ORIGINAL ISSUE PUBLISHED",
+  "case_id": "independent-outcome-audit-20261201",
+  "original_issue_url": "https://github.com/egoist/oi/issues/8",
+  "title_sha256": "c75b9eba8c0c09e4cbffd9cfc7ac4e75fb57b9fb29c00de0b9befb221d01c2d4",
+  "body_sha256": "7e2ce935c0e440cef2fd495ec9d82887030ba056048fc7e94bdf0a2f25003500",
+  "approved_case_ref": "06f399901abfff5b87d7095ff7e45b50930bf513",
+  "source_head": "65a48ff95a304338aceb948a1c328c4aecc2a8dd",
+  "evidence_urls": [
+    "https://github.com/egoist/oi/issues/8",
+    "https://github.com/opensiro-contributions/oi/commit/06f399901abfff5b87d7095ff7e45b50930bf513"
+  ],
+  "next_action": "Observe original maintainer feedback; no implementation or reply authority implied"
+}
