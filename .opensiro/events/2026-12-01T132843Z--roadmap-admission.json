@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-01T132843Z--roadmap-admission",
+  "recorded_at": "2026-12-01T13:28:43Z",
+  "actor": "OpenSiro roadmap executor (AI-assisted)",
+  "kind": "DECISION",
+  "decision": "ACTIVE/ALLOW baseline for owner-directed admitted PLAN_ONLY roadmap under standing queue-activation instruction; no publication or product implementation authority",
+  "case_id": "independent-outcome-audit-20261201",
+  "evidence_urls": [
+    "https://github.com/opensiro/upstream/issues/58",
+    "https://github.com/opensiro/upstream/blob/6281adbff6ba8303f9b17db55c7166e02ac21bf6/PROTOCOL.md",
+    "https://github.com/opensiro/vsm-harness-index/blob/964a49b562d3a075e129d9f5853b5dd2e4eb01b8/assessments/oi/oi.md"
+  ],
+  "next_action": "Reconcile publication history; no post without exact owner consent"
+}
