@@ -8,7 +8,7 @@
 - Accepted assessment blob SHA: 1fd031639495f3d20e6a10093e49c8ac51761a12
 - Accepted review ref: 8dd4c80ab72cb823a6ee20a2d3e446b970303ba8
 - Accepted reviewed at: 2026-11-30
-- Profile / Methodology: 0.2.4 / 0.3.8
+- Profile / Skills procedure: 0.2.4 / 0.3.8
 - System in focus: One root coding session and direct children in shared Kernel across CLI, ACP, HTTP, C ABI; excludes vendor libraries, model providers and maintainer CI/governance.
 - Accepted VSM vector: S1=A · S2=A · S3=A(P) · S3*=— · S4=— · S5=—
 - Repository-wide source map: source tree, architecture, root Turn, child registry, scope/gate/reviewer, JS plugins and hooks, clients, config, replay/updater, native tests and release workflow screened. 82 files changed since historical pin; current conclusions provisional. https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/Turn.zig#L621-L655; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/subagent.zig#L905-L972; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/subagents.md; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/plugins.md; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/reviewer.zig#L1-L15; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/architecture.md; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/cli/update.zig#L238-L258; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/replay.zig#L162-L227; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/security.md
@@ -54,3 +54,12 @@ Matched custom-hook vs proposed constructor integration/review/maintenance, no s
 - Result: NEEDS_EVIDENCE
 - External issue: DRAFT — NOT PUBLISHED
 Initial history discovery HISTORY_UNVERIFIED (missing meta); no native publication or product edits.
+
+## Publication reconciliation
+- Publication review source HEAD: 65a48ff95a304338aceb948a1c328c4aecc2a8dd
+- Publication review action: original_issue
+- Publication review destination: https://github.com/egoist/oi
+- Publication review title SHA256: c75b9eba8c0c09e4cbffd9cfc7ac4e75fb57b9fb29c00de0b9befb221d01c2d4
+- Publication review history SHA256: 0cfb2405774435dc20f78f97fabf8693907ab3df0a18eb809c4b941befa376ce
+- Publication review resolution: NEW_DISTINCT_OUTCOME
+- Publication review rationale: Bounded native/history search found no matching publication; #7 concerns routine late-report delivery and merged PR #3 pre-call permission review, not claim-bound independently selected artifact audit and return to root control. New outcome remains hypothetical; no maintainer demand or global novelty asserted. Original blank Issue route verified; fork Issues disabled.
