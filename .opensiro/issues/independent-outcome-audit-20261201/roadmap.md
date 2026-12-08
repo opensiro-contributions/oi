@@ -1,65 +1,75 @@
-# oi — independent outcome audit
+# oi — reconciled existing Roadmap
+
 ## Identity and pins
 - Receipt contract: proposal-gate
 - Original repository: egoist/oi
-- Original HEAD: 65a48ff95a304338aceb948a1c328c4aecc2a8dd
-- Observed at: 2026-12-01
-- Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/964a49b562d3a075e129d9f5853b5dd2e4eb01b8/assessments/oi/oi.md
-- Accepted assessment blob SHA: 1fd031639495f3d20e6a10093e49c8ac51761a12
-- Accepted review ref: 8dd4c80ab72cb823a6ee20a2d3e446b970303ba8
-- Accepted reviewed at: 2026-11-30
-- Profile / Skills procedure: 0.2.4 / 0.3.8
+- Original HEAD: f83520fe499c3ff72426077d8b0fac04fd9e5f72
+- Observed at: 2026-12-08
+- Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/oi/oi.md
+- Accepted Index commit: ac52a10a90a6a2cecc60ca17ada0c6c9d219a124
+- Accepted assessment blob SHA: a3fba139017b42c165ff58738599e39ef970d1b6
+- Accepted review ref: f83520fe499c3ff72426077d8b0fac04fd9e5f72
+- Accepted reviewed at: 2026-12-08
+- Accepted Profile version: 0.2.4
+- Accepted Methodology version: 0.3.8
+- Accepted VSM vector: S1=A · S2=A · S3=A(P) · S3*=C · S4=— · S5=—
+- Assessment freshness source HEAD: f83520fe499c3ff72426077d8b0fac04fd9e5f72
+- Assessment source relevance: NO_MATERIAL_DRIFT
+- Assessment source evidence: Same pinned assessed source https://github.com/egoist/oi/commit/f83520fe499c3ff72426077d8b0fac04fd9e5f72 (current default HEAD f83520fe499c3ff72426077d8b0fac04fd9e5f72); no intervening source change.
 - System in focus: One root coding session and direct children in shared Kernel across CLI, ACP, HTTP, C ABI; excludes vendor libraries, model providers and maintainer CI/governance.
-- Accepted VSM vector: S1=A · S2=A · S3=A(P) · S3*=— · S4=— · S5=—
-- Repository-wide source map: source tree, architecture, root Turn, child registry, scope/gate/reviewer, JS plugins and hooks, clients, config, replay/updater, native tests and release workflow screened. 82 files changed since historical pin; current conclusions provisional. https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/Turn.zig#L621-L655; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/subagent.zig#L905-L972; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/subagents.md; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/plugins.md; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/reviewer.zig#L1-L15; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/architecture.md; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/cli/update.zig#L238-L258; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/replay.zig#L162-L227; https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/security.md
+- Repository-wide source map: Scope-preserving synchronization against accepted six-function assessment https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/oi/oi.md; source-native targeted recheck of ownership and original feedback, not a fresh exhaustive whole-repository search. Original source at https://github.com/egoist/oi/tree/f83520fe499c3ff72426077d8b0fac04fd9e5f72; relevant paths [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig); [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig); [src/hooks.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/hooks.zig); [docs/plugins.md](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/docs/plugins.md); [docs/subagents.md](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/docs/subagents.md). Prior source survey retained via https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/roadmap.md.
+
 ## Rights and authority
-MIT, exact original/fork parent verified; admin/push permission; no root contributor/CLA/DCO/AI policy or template found, non-core PR route unverified. No permission for public issue or implementation. Fork Issues disabled.
+MIT per current original repository metadata; exact parent and push permission verified; ACTIVE/ALLOW at meta d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b. Prior contributor/formality review is historical; no current public consent or implementation authorization sought. No change to product branch, original Issue, fork Issue, existing publication receipt or draft.
+
 ## Existing work / overlap
-[#7](https://github.com/egoist/oi/issues/7) OPEN: late background report loss at root finish; source-supported, NOT_RUN. PR #3 merged 4dbc602a51f81c52288358e3dec5f9f2b7eca09c pre-tool reviewer, not outcome auditor. Six merged PRs, no open PR at screening. Stop hooks and fresh read-only child exist.
+Historical proposal at [prior canonical receipt](https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/roadmap.md), prior [Human](https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/issue.md) and [AI](https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/constructor-sufficiency.md). Existing original [Issue](https://github.com/egoist/oi/issues/8) is closed / not_planned at readback on 2026-12-08. [Maintainer feedback](https://github.com/egoist/oi/issues/8#issuecomment-7319315786): Maintainer reported mock-provider reproduction and closed as not planned. Historical publication/drafts are immutable evidence, not the current proposal. Current Index re-review https://github.com/opensiro/vsm-harness-index/issues/3911, merged PR https://github.com/opensiro/vsm-harness-index/pull/3913.
+
+The maintainer's plugin composes a read-only child, typed structured result and a stop-hook continue response. The source trace supports an existing C; the same path existed at the earlier pin. No duplicate audit constructor.
+
 ## Function ownership
-- S1 disposition: A; model Turn owns coding choices, NO_TARGET.
-- S2 disposition: A; parent selects partition/worktree, NO_TARGET.
-- S3 disposition: A(P); steer/cancel children, operator stop, NO_TARGET; report race prerequisite.
-- S3* disposition: —; pre-tool review and generic child/stop hooks do not bind alternative outcome audit; P0.
-- S4 disposition: —; updater version rule/replay variants not prospective adaptation loop; DEFER.
-- S5 disposition: —; config permission policy not identity governance; NO_TARGET, intent UNKNOWN.
-- Priority rationale: Existing root lifecycle, independent read-only child and feedback seams make S3* smallest complete hypothetical constructor; S4 would need prospective option selection/return, S5 lacks legitimate runtime identity owner.
+- S1 disposition: A; Model Turn executes coding choices; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S2 disposition: A; Parent partitions work and worktrees; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S3 disposition: A(P); Agent steers/cancels children; operator stop; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S3* disposition: C; Stop hook and fresh scoped read-only child return outcome discrepancy; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S4 disposition: —; Release update/replay not a prospective adaptation loop; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S5 disposition: —; Configuration/permissions are not ultimate policy; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+
 ## Parallel contribution-on-top review
-- Evaluation object: Exception-selected audit of a reported coding outcome when ordinary reporting is insufficient.
-- Existing-work overlap: Generic stop hook can run tests; fresh profile/plugin spawn supports independent reads; #7 fixes routine report delivery, PR #3 pre-call permission checks. None establishes claim-specific complementary audit receipt.
-- Our on-top contribution: Selective, independently configured read-only outcome auditor with claim-bound direct artifact evidence, typed receipt and return to root control. Reuse child scope and stop feedback; trust developer selection, bind evidence to claim/snapshot, record corroborate/discrepancy/unknown and deliver to root. No mandatory routine QA.
-- Incremental benefit: HYPOTHETICAL: root can revise a false completion claim using an alternative observation not controlled by the worker.
-- Decision scope: Root session only; no universal verification or maintainer adoption claim.
+- Evaluation object: Existing audited-claim example: read actual artifacts in fresh child; return discrepancy through stop hook into root turn. No new production capability requested.
+- Existing-work overlap: The maintainer's plugin composes a read-only child, typed structured result and a stop-hook continue response. The source trace supports an existing C; the same path existed at the earlier pin. No duplicate audit constructor.
+- Our on-top contribution: NO_QUALIFIED_C_TARGET — scoped existing proposal already has C; no new function proposed.
+- Incremental benefit: HYPOTHETICAL and unmeasured; no new constructor for already established C.
+- Decision scope: Existing case only; construction sufficiency, not product adoption or new outreach.
+
 ## Capability priority
-- Target transition: S3*=— -> S3*=C
-- P0: Selective, independently configured read-only outcome auditor with claim-bound direct artifact evidence, typed receipt and return to root control.
-- P1 dependencies: Settle late background reports; verify evidence snapshot, scope ceilings, schema and budget/cancel behavior; native regression tests.
+- Priority rationale: Existing accepted C falsifies the scoped missing-constructor claim; other functions have no independently evidenced new target in this synchronization.
+- Target transition: NO_QUALIFIED_C_TARGET
+- Parent mode witness: NONE
+- P0: NO_QUALIFIED_C_TARGET — scoped existing proposal already has C; no new function proposed.
+- P1 dependencies: No new API. If independently requested, reproduce the reported mock-provider case and test malformed output, revoked scope, unknown evidence and stop feedback.
 - P2 optional: NONE
-- Proposed C construction: Trusted opt-in selective developer auditor profile/selector; fresh child direct artifact access; strict typed event bound to claim and snapshot; discrepancy/unknown into root context, root retains S3 remediation. No audited worker control of verdict; unselected audit preserves ordinary mode.
-- C sufficiency falsifier: Current first-party equivalent C already exists, or audit only reads self-report, lacks independent authority, or cannot feed root control.
-- Scenario basis: HYPOTHETICAL
-- Proposal-stage decision: GO
-- Research disposition: NEEDS_EVIDENCE
-- Proposed validation: Native mock-provider e2e; false/true claims, direct artifact read, new root step, opt-out, stale snapshot, malformed receipt, permission denial, late report, cancellation/limits.
+- Proposed C construction: NO_QUALIFIED_C_TARGET — scoped existing proposal already has C; no new function proposed. No new API. If independently requested, reproduce the reported mock-provider case and test malformed output, revoked scope, unknown evidence and stop feedback.
+- C sufficiency falsifier: No source-backed missing link for this scoped C target; the maintainer's test report is not independently reproduced.
+- Scenario basis: OBSERVED
+- Proposal-stage decision: NO_GO
+- Research disposition: NO_USEFUL_CHANGE
+- Proposed validation: Existing audited-claim example: read actual artifacts in fresh child; return discrepancy through stop hook into root turn. No new production capability requested.
 - Validation state: NOT_RUN
-- Proposal falsifier: No independent access or no returned feedback, or same result from current equivalent native constructor.
+- Proposal falsifier: No source-backed missing link for this scoped C target; the maintainer's test report is not independently reproduced.
+
 ## Implementation options
-Reuse unchanged for ordinary tests; extend first-party Turn completion seam plus scoped child and Store; adjacent #7 repair not C.
+No new API. If independently requested, reproduce the reported mock-provider case and test malformed output, revoked scope, unknown evidence and stop feedback.
+
 ## Specification and domain alternatives
-No Profile/Skills change; MIT domain fork only under separate implementation authority.
+Reuse current native path before any additional constructor. No new Profile/Skills issue or domain fork warranted by this synchronization.
+
 ## Cost experiment
 - Cost status: NOT_MEASURED
-Matched custom-hook vs proposed constructor integration/review/maintenance, no savings claimed.
-## Delivery and publication
-- Result: NEEDS_EVIDENCE
-- External issue: DRAFT — NOT PUBLISHED
-Initial history discovery HISTORY_UNVERIFIED (missing meta); no native publication or product edits.
+Native and proposed options must be compared on the same task; no measured cost reduction.
 
-## Publication reconciliation
-- Publication review source HEAD: 65a48ff95a304338aceb948a1c328c4aecc2a8dd
-- Publication review action: original_issue
-- Publication review destination: https://github.com/egoist/oi
-- Publication review title SHA256: c75b9eba8c0c09e4cbffd9cfc7ac4e75fb57b9fb29c00de0b9befb221d01c2d4
-- Publication review history SHA256: 0cfb2405774435dc20f78f97fabf8693907ab3df0a18eb809c4b941befa376ce
-- Publication review resolution: NEW_DISTINCT_OUTCOME
-- Publication review rationale: Bounded native/history search found no matching publication; #7 concerns routine late-report delivery and merged PR #3 pre-call permission review, not claim-bound independently selected artifact audit and return to root control. New outcome remains hypothetical; no maintainer demand or global novelty asserted. Original blank Issue route verified; fork Issues disabled.
+## Delivery and publication
+- Result: NO_USEFUL_CHANGE
+- External issue: DRAFT — NOT PUBLISHED
+- Prior published original: https://github.com/egoist/oi/issues/8 (closed / not_planned); earlier exact payload and events unchanged. DRAFT refers only to this new research revision; no new external action.
+- Next action: No new outreach; retain existing native solution; do not reopen prior proposal solely to seek C.

@@ -1,65 +1,95 @@
 # oi — source-native C-construction technical contract
-Canonical storage: opensiro-contributions/oi@opensiro/meta:.opensiro/issues/independent-outcome-audit-20261201/.
-[issue.md](issue.md) · [roadmap.md](roadmap.md). PLAN_ONLY. **DRAFT — NOT PUBLISHED**.
+
+**DRAFT — NOT PUBLISHED** · PLAN_ONLY · NOT_RUN
+
+**Canonical decision receipt:** [roadmap.md](roadmap.md) owns all six-function grades and priorities
+
+**Level 1 / Human decision Issue:** [issue.md](issue.md)
+
 
 ## 1. Function-specific construction boundary and methodology checks
-**Source and mode boundary:** 65a48ff95a304338aceb948a1c328c4aecc2a8dd. Root Turn and direct children across native CLI, ACP, HTTP, C ABI; excludes vendor/maintainer/provider governance. Historical vector in receipt.
-**Target transition:** S3*=— -> S3*=C
-**Six-function dependencies (S1/S2/S3/S3*/S4/S5):** S1 produces claim; S2 bounds child worktrees; S3 root chooses remediation; S3* audit independently challenges selected claim; S4/S5 unchanged. Parent rights ceiling holds.
-**Function witness:** When routine reporting insufficient, trusted selective trigger appoints independent fresh read-only auditor with direct access to bound workspace artifacts. Auditor owns corroborate/discrepancy/unknown judgment; root owns response.
-**Counterfactual owner test:** Without configured auditor, generic stop event and child report still work, but no independently selected claim-specific alternative judgment returns.
-**Possible methodological negative control:** Pre-call reviewer and worker-directed QA are not S3*; deliberate omission UNKNOWN.
-**Contributor / maintainer priorities:** NOT_STATED; #7 is report delivery.
+
+**Source and mode boundary:** One root coding session and direct children in shared Kernel across CLI, ACP, HTTP, C ABI; excludes vendor libraries, model providers and maintainer CI/governance. Scope-preserving synchronization against accepted six-function assessment https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/oi/oi.md; source-native targeted recheck of ownership and original feedback, not a fresh exhaustive whole-repository search. Original source at https://github.com/egoist/oi/tree/f83520fe499c3ff72426077d8b0fac04fd9e5f72; relevant paths [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig); [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig); [src/hooks.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/hooks.zig); [docs/plugins.md](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/docs/plugins.md); [docs/subagents.md](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/docs/subagents.md). Prior source survey retained via https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/roadmap.md.
+
+**Target transition:** NO_QUALIFIED_C_TARGET
+
+**Six-function dependencies (S1/S2/S3/S3*/S4/S5):** See canonical dispositions in [roadmap.md](roadmap.md). Existing accepted C falsifies the scoped missing-constructor claim; other functions have no independently evidenced new target in this synchronization.
+
+**Function witness:** Existing audited-claim example: read actual artifacts in fresh child; return discrepancy through stop hook into root turn. No new production capability requested. The maintainer's plugin composes a read-only child, typed structured result and a stop-hook continue response. The source trace supports an existing C; the same path existed at the earlier pin. No duplicate audit constructor.
+
+**Counterfactual owner test:** No source-backed missing link for this scoped C target; the maintainer's test report is not independently reproduced.
+
+**Possible methodological negative control:** Do not treat generic event or permission routing as evidence of a discretionary function; NONE
+
+**Contributor / maintainer priorities:** Maintainer reported mock-provider reproduction and closed as not planned. https://github.com/egoist/oi/issues/8#issuecomment-7319315786
+
 
 ## 2. Source-pinned baseline and parallel native Track A / on-top Track B
-**Original native workflow:** [Turn.stopHooks](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/Turn.zig#L621-L655) sends last_message and session_id; continue appends context and nextStep. [Turn.finish](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/Turn.zig#L812-L833) emits terminal event, releases scope. [Delivery](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/subagent.zig#L925-L972) returns early if parent scope active.
-**Closest existing solution:** User stop-hook, fresh explore child, manual diff or replay. Generic plugin spawn accepts running session ID. No packaged claim-specific audit.
-**Relevant original Issues/PRs:** [#7](https://github.com/egoist/oi/issues/7) open, source-supported report race NOT_RUN. [#3](https://github.com/egoist/oi/pull/3) maintainer-authored/AI-disclosed; head 392f9b19bee22bc65ba9f60a863a497c758baea4, merged 4dbc602a51f81c52288358e3dec5f9f2b7eca09c pre-tool reviewer. Six merged PRs, no open at screening.
-| C link | Track A | Track B | Falsifier |
-| --- | --- | --- | --- |
-| Select claim independently | Hooks and generic profiles | Trusted selective auditor config and native root seam | Worker controls selection/verdict |
-| Alternative evidence | Fresh read-only child and scope | Claim/snapshot ID, direct artifact access, strict receipt | Only self-report |
-| Feedback | Stop hook continue and child report | Persist audit event, root corrective context, explicit unverified result | No effect on root |
-**On-top distinctness:** Ordinary #7 report repair is independent; pre-call reviewer lacks tool output. Generic hook can check, but no first-party audit contract. Dedicated optional constructor avoids new orchestration framework.
-**Source ambiguity / rights blockers:** MIT; no root CONTRIBUTING/CLA/DCO/AI policy/template found; non-core PR path unverified. Native tests NOT_RUN. Initial publication history HISTORY_UNVERIFIED.
 
-## 3. Minimal complete S3* first-party C construction
-**Required property:** Developer composes independent autonomous audit owner, alternative evidence challenges selected ordinary claim and informs control; not mandatory QA.
-| Native component | Existing source | Proposed edit | Authority / effect |
-| --- | --- | --- | --- |
-| Trusted selection | [config](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/config.zig#L388-L402), [end_turn](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/Turn.zig#L531-L534) | Opt-in selective auditor profile/selector, claim ID, eligibility and root-only trigger after ordinary completion candidate, settle pending reports | Developer composes; runtime enforces budgets; no audit recursion |
-| Independent evidence and receipt | [child completion](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/subagent.zig#L477-L527), [Scope](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/Scope.zig#L264-L306), [plugins](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/plugins.md) | Fresh foreground child direct read-only snapshot/artifact access, no unnecessary network/spawn. Validate typed corroborate/discrepancy/unknown and evidence refs beyond looksLikeJson; bind to claim and snapshot | Auditor judges, no writes/privilege expansion |
-| Return | [stopHooks](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/Turn.zig#L621-L655), [finish](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/src/Turn.zig#L812-L833) | Append independent audit event, deliver evidence/unknown to root; distinguish ordinary complete from verified; explicit budget/cancel outcomes | Root can correct, decline or explain; audit doesn't allocate resources |
-**Architectural C-sufficiency argument:** Together the native trigger, trusted developer composition, independent direct observation, evidence-bound judgment and control return fulfill the proposed audit chain. Current generic mechanisms reuse most transport but not function-specific contract. Current equivalent first-party audit already exists; or auditor relies only on self-report, cannot observe independently, or never feeds root control.
-**Explicit non-goals:** No audit of every turn, new S4/S5 owner, elevated rights, or universal proof.
-**Implementation dependency graph:** P1 settle pending reports and verify scope/receipt; P0 selection + direct independent evidence + typed receipt + control feedback; then native tests.
+**Original native workflow:** The maintainer's plugin composes a read-only child, typed structured result and a stop-hook continue response. The source trace supports an existing C; the same path existed at the earlier pin. No duplicate audit constructor. [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig); [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig); [src/hooks.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/hooks.zig); [docs/plugins.md](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/docs/plugins.md); [docs/subagents.md](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/docs/subagents.md)
+
+**Closest existing solution:** The maintainer's plugin composes a read-only child, typed structured result and a stop-hook continue response. The source trace supports an existing C; the same path existed at the earlier pin. No duplicate audit constructor.
+
+**Relevant original Issues/PRs:** Historical proposal at [prior canonical receipt](https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/roadmap.md), prior [Human](https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/issue.md) and [AI](https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/constructor-sufficiency.md). Existing original [Issue](https://github.com/egoist/oi/issues/8) is closed / not_planned at readback on 2026-12-08. [Maintainer feedback](https://github.com/egoist/oi/issues/8#issuecomment-7319315786): Maintainer reported mock-provider reproduction and closed as not planned. Historical publication/drafts are immutable evidence, not the current proposal. Current Index re-review https://github.com/opensiro/vsm-harness-index/issues/3911, merged PR https://github.com/opensiro/vsm-harness-index/pull/3913.
+
+**On-top distinctness:** NO_QUALIFIED_C_TARGET — scoped existing proposal already has C; no new function proposed. No new API. If independently requested, reproduce the reported mock-provider case and test malformed output, revoked scope, unknown evidence and stop feedback.
+
+**Source ambiguity / rights blockers:** No new publication or implementation approved; native tests not run. MIT per current original repository metadata; exact parent and push permission verified; ACTIVE/ALLOW at meta d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b. Prior contributor/formality review is historical; no current public consent or implementation authorization sought. No change to product branch, original Issue, fork Issue, existing publication receipt or draft.
+
+
+## 3. Minimal complete scoped no-new-target first-party C construction
+
+**Required property:** Function-specific lawful decision owner, actual effect and return; NO_QUALIFIED_C_TARGET — scoped existing proposal already has C; no new function proposed.
+
+**Architectural C-sufficiency argument:** No new API. If independently requested, reproduce the reported mock-provider case and test malformed output, revoked scope, unknown evidence and stop feedback. NONE
+
+**Explicit non-goals:** No widening of parent authority, no unrelated controller or product changes, no external communication.
+
+**Implementation dependency graph:** No new API. If independently requested, reproduce the reported mock-provider case and test malformed output, revoked scope, unknown evidence and stop feedback.
+
 
 ## 4. Priorities, optional alternative and stopping rules
-**P0 and P1:** Selective, independently configured read-only outcome auditor with claim-bound direct artifact evidence, typed receipt and return to root control. Settle late background reports, snapshot, scope, schema and budget/cancel.
-**P2:** NONE.
-**Alternative path:** Use ordinary stop-hook test or #7 repair for their own scope; no independent audit claim.
-**Stop:** Current equivalent first-party audit already exists; or auditor relies only on self-report, cannot observe independently, or never feeds root control. Stop if rights denied; missing measured savings alone not NO_GO.
+
+**P0 and P1:** NO_QUALIFIED_C_TARGET — scoped existing proposal already has C; no new function proposed. No new API. If independently requested, reproduce the reported mock-provider case and test malformed output, revoked scope, unknown evidence and stop feedback.
+
+**P2:** NONE
+
+**Alternative path:** The maintainer's plugin composes a read-only child, typed structured result and a stop-hook continue response. The source trace supports an existing C; the same path existed at the earlier pin. No duplicate audit constructor.
+
+**Stop:** No source-backed missing link for this scoped C target; the maintainer's test report is not independently reproduced.
+
 
 ## 5. Future source-native acceptance — derive tests, do not copy a matrix
-**Native test commands and entry points:** [docs/development.md](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/docs/development.md) lists zig build test and zig build e2e; [tests/e2e.sh](https://github.com/egoist/oi/blob/65a48ff95a304338aceb948a1c328c4aecc2a8dd/tests/e2e.sh#L1190-L1206) stop hooks, child and plugin tests L699-L741 and L1365-L1379. Zig not on VM PATH. NOT_RUN.
-**Positive functional closure:** Scripted root falsely claims success; auditor reads contrary artifact, records claim-bound discrepancy and root receives corrective context.
-**Independent alternative (where applicable):** Same task with corroborating artifact yields corroborate; another trusted policy changes lawful selection. Transport does not decide verdict.
-**Negative authority and compatibility (where applicable):** No selection preserves native behavior; unauthorized write, stale snapshot, malformed schema, late child completion, budget/cancel must not produce falsely verified status.
-**Matched native alternative:** Same false claim with ordinary child report and generic stop hook; compare evidence and subsequent root behavior.
-| Proposed case | Setup | Expected effect | Falsifier |
-| --- | --- | --- | --- |
-| Contradiction | Mock provider/false claim | Independent read + discrepancy event + later root step | Only self-report/no feedback |
-| Corroboration/opt-out | Correct artifact and disabled config | Distinct receipt / native behavior | Hardcoded audit |
-| Settlement/authority | Stale snapshot, delayed child, denied scope | Explicit unknown/denial | False verified state |
-Results NONE / NOT_RUN.
+
+**Native test commands and entry points:** NOT_RUN; tests proposed below, no invented command or successful runtime test.
+
+**Positive functional closure:** Existing audited-claim example: read actual artifacts in fresh child; return discrepancy through stop hook into root turn. No new production capability requested.
+
+**Independent alternative (where applicable):** Compare existing owner/native path with proposed scoped decision, no duplicate if equivalent.
+
+**Negative authority and compatibility (where applicable):** No source-backed missing link for this scoped C target; the maintainer's test report is not independently reproduced.
+
+**Matched native alternative:** The maintainer's plugin composes a read-only child, typed structured result and a stop-hook continue response. The source trace supports an existing C; the same path existed at the earlier pin. No duplicate audit constructor.
+
 
 ## 6. Proposal verdict, falsification, evidence ownership and handoff
-**Proposal-stage decision:** GO
-**Research disposition:** NEEDS_EVIDENCE
-**Primary falsifier:** Current equivalent first-party audit already exists; or auditor relies only on self-report, cannot observe independently, or never feeds root control.
+
+**Proposal-stage decision:** NO_GO
+
+**Research disposition:** NO_USEFUL_CHANGE
+
+**Primary falsifier:** No source-backed missing link for this scoped C target; the maintainer's test report is not independently reproduced.
+
 **Validation state:** NOT_RUN
-**Ownership of truth:** Original owns source facts; Index historical grade; [roadmap.md](roadmap.md) proposal; future independent native test and assessment own actual outcome.
+
+**Ownership of truth:** Profile semantics, Skills method, Index accepted assessment, original project implementation, roadmap.md case decision.
+
 **Cost status:** NOT_MEASURED
-**Next permitted action:** Internal plan persistence, history/native payload gate; no code or public post without separate approval.
-**Human backlink:** [issue.md](issue.md); **case receipt:** [roadmap.md](roadmap.md).
-**AI disclosure:** AI-assisted, no native test or human approval claimed.
+
+**Next permitted action:** No new outreach; retain existing native solution; do not reopen prior proposal solely to seek C.
+
+**Human backlink:** [issue.md](issue.md)
+
+**case receipt:** [roadmap.md](roadmap.md)
+
+**AI disclosure:** Static AI-assisted reconciliation; no independent review, native test or adoption claim.

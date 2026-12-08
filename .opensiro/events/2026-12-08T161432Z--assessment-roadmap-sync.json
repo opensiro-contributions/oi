@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-08T161432Z--assessment-roadmap-sync",
+  "recorded_at": "2026-12-08T16:14:32Z",
+  "actor": "OpenSiro roadmap executor (AI-assisted)",
+  "kind": "DECISION",
+  "case_id": "independent-outcome-audit-20261201",
+  "decision": "NO_GO / NO_USEFUL_CHANGE; accepted assessment reconciled; no external publication",
+  "evidence_urls": [
+    "https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/oi/oi.md",
+    "https://github.com/opensiro/vsm-harness-index/pull/3913",
+    "https://github.com/egoist/oi/issues/8#issuecomment-7319315786",
+    "https://github.com/egoist/oi/commit/f83520fe499c3ff72426077d8b0fac04fd9e5f72",
+    "https://github.com/opensiro-contributions/oi/blob/d6e18dfd145cb9e8f02feedd8eb8931fb31e4f8b/.opensiro/issues/independent-outcome-audit-20261201/roadmap.md"
+  ],
+  "next_action": "No new outreach; retain existing native solution; do not reopen prior proposal solely to seek C."
+}
